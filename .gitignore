@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Data: never commit downloaded datasets, real PHI, or real customer data.
+# Only data/README.md (download instructions) is tracked.
+data/*
+!data/README.md
+
+# Large or generated artifacts
+*.parquet
+*.pkl
+*.joblib
+models/
+mlruns/
