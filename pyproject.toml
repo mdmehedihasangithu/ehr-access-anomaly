@@ -8,7 +8,7 @@ version = "0.0.1"
 description = "Flags suspicious access to electronic health records, such as staff opening records of patients outside their care relationship, using simulated access logs."
 readme = "README.md"
 license = "Apache-2.0"
-requires-python = ">=3.11"
+requires-python = ">=3.12"
 authors = [{ name = "Md Mehedi Hasan" }]
 keywords = ["health information security", "anomaly detection", "EHR audit logs", "insider threat"]
 dependencies = [

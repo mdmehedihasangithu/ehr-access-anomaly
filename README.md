@@ -43,7 +43,7 @@ pip install -e .
 pytest
 ```
 
-Requires Python 3.11 or later.
+Requires Python 3.12 or later.
 
 ## Quick start (planned API for v0.1)
 

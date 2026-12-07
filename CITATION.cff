@@ -11,7 +11,7 @@ authors:
     # orcid: "https://orcid.org/0000-0000-0000-0000"   <- add your ORCID iD
 repository-code: "https://github.com/mdmehedihasangithu/ehr-access-anomaly"
 # doi: "10.5281/zenodo.XXXXXXX"   <- add after the first Zenodo release
-# date-released: "2027-MM-DD"     <- set at each release
+# date-released: "YYYY-MM-DD"     <- set at each release
 keywords:
   - "health information security"
   - "anomaly detection"
